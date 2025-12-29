@@ -1,9 +1,9 @@
 # Spotify Genre Segmentation Project
 
 ## 📌 Project Overview
-[cite_start]This project involves building an automated system to analyze Spotify tracks and group them into clusters based on their auditory features[cite: 5]. [cite_start]By leveraging Machine Learning techniques (K-Means Clustering), the system segments songs into distinct groups, providing a foundation for a music recommendation engine[cite: 2, 4].
+This project involves building an automated system to analyze Spotify tracks and group them into clusters based on their auditory features. By leveraging Machine Learning techniques (K-Means Clustering), the system segments songs into distinct groups, providing a foundation for a music recommendation engine.
 
-[cite_start]The algorithm analyzes key features such as **Danceability**, **Energy**, **Acousticness**, and **Valence** to understand the "auditory properties" of diverse songs[cite: 4].
+The algorithm analyzes key features such as **Danceability**, **Energy**, **Acousticness**, and **Valence** to understand the "auditory properties" of diverse songs.
 
 ## 📂 Directory Structure
 The project follows a modular data science architecture:
